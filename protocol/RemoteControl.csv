@@ -1,0 +1,11 @@
+Name;Message;Multiplexing/Group;Startbit;Length [Bit];Byte Order;Value Type;Initial Value;Factor;Offset;Minimum;Maximum;Unit;Value Table;Comment;SigType;GenSigILSupport;GenSigSendType;GenSigInactiveValue;GenSigStartValue;SPN
+Remote_enable;Romote_Control;-;0;1;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_emerSTOP;Romote_Control;-;1;1;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_Gear;Romote_Control;-;2;2;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_mode;Romote_Control;-;4;2;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_Self_Rotetion;Romote_Control;-;6;1;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_EPB_en;Romote_Control;-;7;1;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_spd_ctrl;Romote_Control;-;8;16;Intel;Unsigned;0;1;0;0;0;m/s;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_steer_ctrl;Romote_Control;-;24;16;Intel;Signed;0;1;0;-32768;32767;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_Brk_ctrl;Romote_Control;-;40;8;Intel;Unsigned;0;1;0;0;0;Mpa;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_self_destroy;Romote_Control;-;63;1;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0

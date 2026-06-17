@@ -1,0 +1,9 @@
+Name;Message;Multiplexing/Group;Startbit;Length [Bit];Byte Order;Value Type;Initial Value;Factor;Offset;Minimum;Maximum;Unit;Value Table;Comment;SigType;GenSigILSupport;GenSigSendType;GenSigInactiveValue;GenSigStartValue;SPN
+Remote_feedback_READY;Up_feedback;-;0;1;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_feedback_Current;Up_feedback;-;4;10;Intel;Unsigned;0;1;-500;0;0;A;<none>;;Default;Yes;NoSigSendType;0;500;0
+Remote_feedback_Voltage;Up_feedback;-;14;10;Intel;Unsigned;0;1;0;0;0;V;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_feedback_SOC;Up_feedback;-;24;8;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_feedback_spd_Left;Up_feedback;-;32;8;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_feedback_spd_Right;Up_feedback;-;40;8;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_feedback_FaultLevel;Up_feedback;-;48;8;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
+Remote_feedback_FaultCode;Up_feedback;-;56;8;Intel;Unsigned;0;1;0;0;0;;<none>;;Default;Yes;NoSigSendType;0;0;0
